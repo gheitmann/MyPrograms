@@ -1,0 +1,301 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.50727</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{8559BD59-EEAB-44C4-80C0-5CC0DC594A35}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>GUIPrograms</RootNamespace>
+    <AssemblyName>GUIPrograms</AssemblyName>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>2.0</OldToolsVersion>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Common.Utils">
+      <HintPath>C:\Program Files (x86)\Team MediaPortal\MediaPortal\Common.Utils.dll</HintPath>
+    </Reference>
+    <Reference Include="Core, Version=1.1.6.21097, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Databases, Version=1.1.6.21099, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Databases.dll</HintPath>
+    </Reference>
+    <Reference Include="Dialogs, Version=1.1.6.21105, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\plugins\Windows\Dialogs.dll</HintPath>
+    </Reference>
+    <Reference Include="RemotePlugins, Version=1.1.6.21102, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\RemotePlugins.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Runtime.Serialization.Formatters.Soap" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Utils, Version=1.1.6.21094, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Utils.dll</HintPath>
+    </Reference>
+    <Reference Include="Common.GUIPlugins">
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Plugins\Windows\Common.GUIPlugins.dll</HintPath>
+    </Reference>
+    <Reference Include="SharpDX">
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\SharpDX.dll</HintPath>
+    </Reference>
+    <Reference Include="SharpDX.Direct3D9">
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\SharpDX.Direct3D9.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Configuration\AppFilesImportProgress.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Configuration\AppFilesView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Configuration\AppSettings.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Configuration\AppSettingsAppExec.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Configuration\AppSettingsDirBrowse.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Configuration\AppSettingsDirCache.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Configuration\AppSettingsFilelauncher.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Configuration\AppSettingsGamebase.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Configuration\AppSettingsGrouper.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Configuration\AppSettingsMameDirect.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Configuration\AppSettingsMyFileIni.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Configuration\AppSettingsMyFileMeedio.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Configuration\AppSettingsPrePost.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Configuration\AppSettingsRoot.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Configuration\FileDetailsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Configuration\FileInfoScraperForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Configuration\ProgramViews.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Configuration\SetupForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Configuration\taggedMenuItem.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GUIPrograms\AllGameInfoScraper.cs" />
+    <Compile Include="ApplicationItems\appDirBrowse.cs" />
+    <Compile Include="ApplicationItems\appDirCache.cs" />
+    <Compile Include="ApplicationItems\appFilesEdit.cs" />
+    <Compile Include="ApplicationItems\appGrouper.cs" />
+    <Compile Include="ApplicationItems\AppItem.cs" />
+    <Compile Include="ApplicationItems\appItemAppExec.cs" />
+    <Compile Include="ApplicationItems\AppItemGamebase.cs" />
+    <Compile Include="ApplicationItems\appItemMameDirect.cs" />
+    <Compile Include="ApplicationItems\ApplicationFactory.cs" />
+    <Compile Include="ApplicationItems\AppList.cs" />
+    <Compile Include="ApplicationItems\appMyFileIni.cs" />
+    <Compile Include="ApplicationItems\appMyFileMeedio.cs" />
+    <Compile Include="FileItems\FileInfo.cs" />
+    <Compile Include="FileItems\FileItem.cs" />
+    <Compile Include="FileItems\FilelinkItem.cs" />
+    <Compile Include="FileItems\FilelinkList.cs" />
+    <Compile Include="FileItems\FileList.cs" />
+    <Compile Include="GUIPrograms\GUIProgramInfo.cs" />
+    <Compile Include="GUIPrograms\GUIPrograms.cs" />
+    <Compile Include="ApplicationItems\MyFileIniImporter.cs" />
+    <Compile Include="ApplicationItems\MyFileIniReader.cs" />
+    <Compile Include="ApplicationItems\MyFileMeedioImporter.cs" />
+    <Compile Include="ApplicationItems\MyGamebaseImporter.cs" />
+    <Compile Include="ApplicationItems\MyMameImporter.cs" />
+    <Compile Include="GUIPrograms\ProgramComparer.cs" />
+    <Compile Include="GUIPrograms\ProgramContentManager.cs" />
+    <Compile Include="GUIPrograms\ProgramDatabase.cs" />
+    <Compile Include="GUIPrograms\ProgramDBComparer.cs" />
+    <Compile Include="GUIPrograms\ProgramFilterItem.cs" />
+    <Compile Include="GUIPrograms\ProgramSettings.cs" />
+    <Compile Include="GUIPrograms\ProgramSort.cs" />
+    <Compile Include="GUIPrograms\ProgramState.cs" />
+    <Compile Include="GUIPrograms\ProgramUtils.cs" />
+    <Compile Include="GUIPrograms\ProgramViewHandler.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Configuration\AppFilesImportProgress.resx">
+      <DependentUpon>AppFilesImportProgress.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Configuration\AppFilesView.resx">
+      <DependentUpon>AppFilesView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Configuration\AppSettings.resx">
+      <DependentUpon>AppSettings.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Configuration\AppSettingsAppExec.resx">
+      <DependentUpon>AppSettingsAppExec.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Configuration\AppSettingsDirBrowse.resx">
+      <DependentUpon>AppSettingsDirBrowse.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Configuration\AppSettingsDirCache.resx">
+      <DependentUpon>AppSettingsDirCache.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Configuration\AppSettingsFilelauncher.resx">
+      <DependentUpon>AppSettingsFilelauncher.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Configuration\AppSettingsGamebase.resx">
+      <DependentUpon>AppSettingsGamebase.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Configuration\AppSettingsGrouper.resx">
+      <DependentUpon>AppSettingsGrouper.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Configuration\AppSettingsMameDirect.resx">
+      <DependentUpon>AppSettingsMameDirect.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Configuration\AppSettingsMyFileIni.resx">
+      <DependentUpon>AppSettingsMyFileIni.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Configuration\AppSettingsMyFileMeedio.resx">
+      <DependentUpon>AppSettingsMyFileMeedio.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Configuration\AppSettingsPrePost.resx">
+      <DependentUpon>AppSettingsPrePost.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Configuration\AppSettingsRoot.resx">
+      <DependentUpon>AppSettingsRoot.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Configuration\FileDetailsForm.resx">
+      <DependentUpon>FileDetailsForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Configuration\FileInfoScraperForm.resx">
+      <DependentUpon>FileInfoScraperForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Configuration\ProgramViews.resx">
+      <DependentUpon>ProgramViews.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Configuration\SetupForm.resx">
+      <DependentUpon>SetupForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Configuration\taggedMenuItem.resx">
+      <DependentUpon>taggedMenuItem.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="GUIPrograms.Base\FileDetailContents.xml" />
+    <Content Include="GUIPrograms.Base\grabber_AllGame_com.xml" />
+    <Content Include="GUIPrograms.Base\ProgramSettingProfiles.xml" />
+    <Content Include="GUIPrograms.Base\ProgramViews.xml" />
+    <Content Include="GUIPrograms.Base\skin\default wide\DialogFileInfo.xml" />
+    <Content Include="GUIPrograms.Base\skin\default wide\myprograms.xml" />
+    <Content Include="GUIPrograms.Base\skin\default\DialogFileInfo.xml" />
+    <Content Include="GUIPrograms.Base\skin\default\myprograms.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

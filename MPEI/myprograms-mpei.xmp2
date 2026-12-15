@@ -1,0 +1,458 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PackageClass xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Version>2.0</Version>
+  <Groups>
+    <Items>
+      <GroupItem Name="Default">
+        <ParentGroup />
+        <DisplayName>Default</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>Default</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\bin\Release\GUIPrograms.dll</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{539b6ddd-b841-4172-b605-f0a4805deec6}-GUIPrograms.dll</ZipFileName>
+              <DestinationFilename>%Plugins%\Windows\GUIPrograms.dll</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\GUIPrograms.Base\FileDetailContents.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{fbb90400-1110-4a22-acbd-b0272e1d0237}-FileDetailContents.xml</ZipFileName>
+              <DestinationFilename>%Config%\FileDetailContents.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\GUIPrograms.Base\ProgramSettingProfiles.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{ff16fe9a-f9d0-48c6-86c2-09c3657e4b34}-ProgramSettingProfiles.xml</ZipFileName>
+              <DestinationFilename>%Config%\ProgramSettingProfiles.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\GUIPrograms.Base\ProgramViews.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{659036b1-8c8e-4484-afd1-30354595f520}-ProgramViews.xml</ZipFileName>
+              <DestinationFilename>%Base%\defaults\ProgramViews.xml</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+      <GroupItem Name="Skin Files">
+        <ParentGroup />
+        <DisplayName>Skin Support</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>Skin Files</Description>
+        <Files>
+          <Items />
+        </Files>
+      </GroupItem>
+      <GroupItem Name="Default Skin Files">
+        <ParentGroup>Skin Files</ParentGroup>
+        <DisplayName>Default</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>Default Skin Files</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\GUIPrograms.Base\skin\default\DialogFileInfo.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{86b81c9b-2381-4722-b407-d22b16a7cb39}-DialogFileInfo.xml</ZipFileName>
+              <DestinationFilename>%Skin%\default\DialogFileInfo.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\GUIPrograms.Base\skin\default\myprograms.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{54832e9f-1c2e-4316-b91e-22e0a7969267}-myprograms.xml</ZipFileName>
+              <DestinationFilename>%Skin%\default\myprograms.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\GUIPrograms.Base\skin\default\Media\hover_my programs.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{9ddca9cd-cf6f-44a4-9d05-918e09b20798}-hover_my programs.png</ZipFileName>
+              <DestinationFilename>%Skin%\default\Media\hover_my programs.png</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+      <GroupItem Name="DefaultWide Skin files">
+        <ParentGroup>Skin Files</ParentGroup>
+        <DisplayName>DefaultWide</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>DefaultWide Skin files</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\GUIPrograms.Base\skin\defaultWide\DialogFileInfo.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b9412b27-f0e6-41a2-9107-07c5bc9b06e8}-DialogFileInfo.xml</ZipFileName>
+              <DestinationFilename>%Skin%\defaultWide\DialogFileInfo.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\GUIPrograms.Base\skin\defaultWide\myprograms.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{8a4cb1f2-9158-42a3-9150-1262f41f1737}-myprograms.xml</ZipFileName>
+              <DestinationFilename>%Skin%\defaultWide\myprograms.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\GUIPrograms.Base\skin\defaultWide\Media\hover_my programs.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{6eafac0d-5f4c-4f7d-bfd3-560b68f01191}-hover_my programs.png</ZipFileName>
+              <DestinationFilename>%Skin%\defaultWide\Media\hover_my programs.png</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+    </Items>
+  </Groups>
+  <Sections>
+    <Items>
+      <SectionItem Guid="df7168db-83ea-4a94-8765-4d7696cffd40" Name="Welcome Screen" ConditionGroup="">
+        <Params>
+          <Items>
+            <SectionParam Name="Header text">
+              <Value>Welcome to the Extension Installer for [Name]</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Description">
+              <Value>This will install [Name] version [Version] on your computer.
+It is recommended that you close all other applications before continuing.
+Click Next to continue or Cancel to exit Setup.</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Left part image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items />
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Welcome Screen</PanelName>
+        <WizardButtonsEnum>NextCancel</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="90e0ac87-f2e3-4545-838d-98f0e067f35c" Name="Tree View Selector" ConditionGroup="">
+        <Params>
+          <Items>
+            <SectionParam Name="Header Title">
+              <Value>Select the features you wish to install</Value>
+              <ValueType>String</ValueType>
+              <Description>Header title</Description>
+            </SectionParam>
+            <SectionParam Name="Header description">
+              <Value />
+              <ValueType>String</ValueType>
+              <Description>Description of section, shown in under section title</Description>
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value>..\GUIPrograms.Base\skin\default\Media\hover_my programs.png</Value>
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+            <SectionParam Name="Description ">
+              <Value />
+              <ValueType>String</ValueType>
+              <Description>Description of this operation</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items />
+        </Actions>
+        <IncludedGroups>
+          <string>Skin Files</string>
+          <string>Default Skin Files</string>
+          <string>DefaultWide Skin files</string>
+        </IncludedGroups>
+        <PanelName>Tree View Selector</PanelName>
+        <WizardButtonsEnum>BackNextCancel</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="f720a17a-7d65-47b9-bbdd-913eda26ad69" Name="Install Section" ConditionGroup="">
+        <Params>
+          <Items>
+            <SectionParam Name="Header Title">
+              <Value>Installing extension</Value>
+              <ValueType>String</ValueType>
+              <Description>Header title</Description>
+            </SectionParam>
+            <SectionParam Name="Header description">
+              <Value>Please wait...</Value>
+              <ValueType>String</ValueType>
+              <Description>Description of section, shown in under section title</Description>
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value>..\GUIPrograms.Base\skin\default\Media\hover_my programs.png</Value>
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items>
+            <ActionItem Name="InstallFiles" ActionType="InstallFiles" ConditionGroup="">
+              <Params>
+                <Items />
+              </Params>
+              <ExecuteLocation>AfterPanelShow</ExecuteLocation>
+            </ActionItem>
+          </Items>
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Install Section</PanelName>
+        <WizardButtonsEnum>Next</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="256c4d2c-3314-4f40-ba2a-af95d88db4fb" Name="Setup Complete" ConditionGroup="">
+        <Params>
+          <Items>
+            <SectionParam Name="Header text">
+              <Value>The Extension Installer Wizard has successfully installed [Name].</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Left part image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Show radio buttons">
+              <Value />
+              <ValueType>Bool</ValueType>
+              <Description>Use radiobutton in place of combobox</Description>
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items />
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Setup Complete</PanelName>
+        <WizardButtonsEnum>Finish</WizardButtonsEnum>
+      </SectionItem>
+    </Items>
+  </Sections>
+  <Dependencies>
+    <Items>
+      <DependencyItem>
+        <Type>MediaPortal</Type>
+        <Id />
+        <MinVersion>
+          <Major>1</Major>
+          <Minor>1</Minor>
+          <Build>6</Build>
+          <Revision>27644</Revision>
+        </MinVersion>
+        <MaxVersion>
+          <Major>1</Major>
+          <Minor>1</Minor>
+          <Build>6</Build>
+          <Revision>27644</Revision>
+        </MaxVersion>
+        <WarnOnly>false</WarnOnly>
+        <Message>requires MediaPortal version 1.1.6.27644 to 1.1.6.27644.</Message>
+        <Name>MediaPortal</Name>
+      </DependencyItem>
+    </Items>
+  </Dependencies>
+  <PluginDependencies>
+    <Items>
+      <PluginDependencyItem AssemblyName="GUIPrograms.dll">
+        <CompatibleVersion>
+          <Items>
+            <CompatibleVersionItem>
+              <MinRequiredVersion>1.1.6.27644</MinRequiredVersion>
+              <DesignedForVersion>1.1.6.27644</DesignedForVersion>
+            </CompatibleVersionItem>
+          </Items>
+        </CompatibleVersion>
+        <SubSystemsUsed>
+          <Items>
+            <SubSystemItem Name="MP.DB" />
+            <SubSystemItem Name="MP.SkinEngine" />
+          </Items>
+        </SubSystemsUsed>
+      </PluginDependencyItem>
+    </Items>
+  </PluginDependencies>
+  <GeneralInfo>
+    <Name>MyPrograms</Name>
+    <Id>8dc93193-b6f2-49ab-bba8-ced6baf203c2</Id>
+    <Author>Team MediaPortal</Author>
+    <HomePage>http://wiki.team-mediaportal.com/1_MEDIAPORTAL_1/17_Extensions/3_Plugins/Programs</HomePage>
+    <ForumPage>http://forum.team-mediaportal.com/mediaportal-plugins-47/myprograms-original-2036/</ForumPage>
+    <UpdateUrl>https://mp-plugins.svn.sourceforge.net/svnroot/mp-plugins/trunk/plugins/MyPrograms/MPEI/update.xml</UpdateUrl>
+    <Version>
+      <Major>1</Major>
+      <Minor>0</Minor>
+      <Build>1</Build>
+      <Revision>0</Revision>
+    </Version>
+    <ExtensionDescription>MyPrograms gives you further control over your HTPC by allowing you to load any windows program while keeping MediaPortal active.</ExtensionDescription>
+    <VersionDescription>- Compatibility with MP 1.2.
+- Changed the way 'wait for exit' works to behave how multishorcut plugin does.
+- Minor layout fixes.
+- Removed access to non working features (allgame scraper).</VersionDescription>
+    <DevelopmentStatus>Beta</DevelopmentStatus>
+    <OnlineLocation>http://www.team-mediaportal.com/index.php?option=com_mtree&amp;task=att_download&amp;link_id=152&amp;cf_id=24</OnlineLocation>
+    <ReleaseDate>2011-09-05T18:26:39.9188642-04:00</ReleaseDate>
+    <Tags>utilities</Tags>
+    <Location>.\[Name]-[Version].mpe1</Location>
+    <Params>
+      <Items>
+        <SectionParam Name="Icon">
+          <Value>..\GUIPrograms.Base\skin\default\Media\hover_my programs.png</Value>
+          <ValueType>File</ValueType>
+          <Description>The icon file of the package (jpg,png,bmp)</Description>
+        </SectionParam>
+        <SectionParam Name="Online Icon">
+          <Value>mp-plugins.svn.sourceforge.net/viewvc/mp-plugins/trunk/plugins/MyPrograms/GUIPrograms.Base/skin/DefaultWide/Media/hover_my%20programs.png</Value>
+          <ValueType>String</ValueType>
+          <Description>The icon file of the package stored online (jpg,png,bmp)</Description>
+        </SectionParam>
+        <SectionParam Name="Configuration file">
+          <Value>%Plugins%\windows\GUIPrograms.dll</Value>
+          <ValueType>Template</ValueType>
+          <Description>The file used to configure the extension.
+ If have .exe extension the will be executed
+ If have .dll extension used like MP plugin configuration</Description>
+        </SectionParam>
+        <SectionParam Name="Online Screenshots">
+          <Value />
+          <ValueType>String</ValueType>
+          <Description>Online stored screenshot urls separated by ; </Description>
+        </SectionParam>
+        <SectionParam Name="Force to uninstall on update">
+          <Value>YES</Value>
+          <ValueType>Bool</ValueType>
+          <Description>Show dialog and force to uninstall previous version when updating an extension. Should only be disabled if you are using an NSIS/MSI installer.</Description>
+        </SectionParam>
+      </Items>
+    </Params>
+  </GeneralInfo>
+  <UniqueFileList>
+    <Items>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\bin\Release\GUIPrograms.dll</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{539b6ddd-b841-4172-b605-f0a4805deec6}-GUIPrograms.dll</ZipFileName>
+        <DestinationFilename>%Plugins%\Windows\GUIPrograms.dll</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\GUIPrograms.Base\FileDetailContents.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{fbb90400-1110-4a22-acbd-b0272e1d0237}-FileDetailContents.xml</ZipFileName>
+        <DestinationFilename>%Config%\FileDetailContents.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\GUIPrograms.Base\ProgramSettingProfiles.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{ff16fe9a-f9d0-48c6-86c2-09c3657e4b34}-ProgramSettingProfiles.xml</ZipFileName>
+        <DestinationFilename>%Config%\ProgramSettingProfiles.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\GUIPrograms.Base\ProgramViews.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{659036b1-8c8e-4484-afd1-30354595f520}-ProgramViews.xml</ZipFileName>
+        <DestinationFilename>%Base%\defaults\ProgramViews.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\GUIPrograms.Base\skin\default\DialogFileInfo.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{86b81c9b-2381-4722-b407-d22b16a7cb39}-DialogFileInfo.xml</ZipFileName>
+        <DestinationFilename>%Skin%\default\DialogFileInfo.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\GUIPrograms.Base\skin\default\myprograms.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{54832e9f-1c2e-4316-b91e-22e0a7969267}-myprograms.xml</ZipFileName>
+        <DestinationFilename>%Skin%\default\myprograms.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="true" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\GUIPrograms.Base\skin\default\Media\hover_my programs.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{9ddca9cd-cf6f-44a4-9d05-918e09b20798}-hover_my programs.png</ZipFileName>
+        <DestinationFilename>%Skin%\default\Media\hover_my programs.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\GUIPrograms.Base\skin\defaultWide\DialogFileInfo.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{b9412b27-f0e6-41a2-9107-07c5bc9b06e8}-DialogFileInfo.xml</ZipFileName>
+        <DestinationFilename>%Skin%\defaultWide\DialogFileInfo.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\GUIPrograms.Base\skin\defaultWide\myprograms.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{8a4cb1f2-9158-42a3-9150-1262f41f1737}-myprograms.xml</ZipFileName>
+        <DestinationFilename>%Skin%\defaultWide\myprograms.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\GUIPrograms.Base\skin\defaultWide\Media\hover_my programs.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{6eafac0d-5f4c-4f7d-bfd3-560b68f01191}-hover_my programs.png</ZipFileName>
+        <DestinationFilename>%Skin%\defaultWide\Media\hover_my programs.png</DestinationFilename>
+      </FileItem>
+    </Items>
+  </UniqueFileList>
+  <ProjectSettings>
+    <FolderGroups>
+      <FolderGroup InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName />
+        <ZipFileName>Installer{CopyFile}\{8a0e99df-d6c4-4793-a4fc-3f641e54c036}-</ZipFileName>
+        <DestinationFilename>%Skin%\default</DestinationFilename>
+        <Folder>..\GUIPrograms.Base\skin\default</Folder>
+        <Group>Default Skin Files</Group>
+        <Recursive>true</Recursive>
+      </FolderGroup>
+      <FolderGroup InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName />
+        <ZipFileName>Installer{CopyFile}\{f2f6282a-0fb8-4d49-9118-e6ff34e92c39}-</ZipFileName>
+        <DestinationFilename>%Skin%\defaultWide</DestinationFilename>
+        <Folder>..\GUIPrograms.Base\skin\defaultWide</Folder>
+        <Group>DefaultWide Skin files</Group>
+        <Recursive>true</Recursive>
+      </FolderGroup>
+    </FolderGroups>
+    <ProjectFilename>myprograms-mpei.xmp2</ProjectFilename>
+    <UpdatePath1>.\update.xml</UpdatePath1>
+    <UpdatePath2 />
+    <UpdatePath3 />
+  </ProjectSettings>
+  <IsSkin>false</IsSkin>
+</PackageClass>

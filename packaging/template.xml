@@ -41,7 +41,55 @@
           </Items>
         </Files>
       </GroupItem>
-      </Items>
+      <GroupItem Name="Titan Skin Files">
+        <ParentGroup>Skin Files</ParentGroup>
+        <DisplayName>Titan</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>Titan Skin Files</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\GUIPrograms.Base\skin\Titan\myprograms.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{8fed0200-f1d3-46da-be0f-c03564f8febd}-myprograms.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\myprograms.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\GUIPrograms.Base\skin\Titan\DialogFileInfo.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4bc7a234-d769-4dfb-97a3-d00f39d0235e}-DialogFileInfo.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\DialogFileInfo.xml</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+      <GroupItem Name="DefaultWideHD Skin Files">
+        <ParentGroup>Skin Files</ParentGroup>
+        <DisplayName>DefaultWideHD</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>DefaultWideHD Skin Files</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\GUIPrograms.Base\skin\DefaultWideHD\myprograms.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{86c821fd-d359-4d56-8767-3ba3f1ac8df1}-myprograms.xml</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWideHD\myprograms.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>..\GUIPrograms.Base\skin\DefaultWideHD\DialogFileInfo.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{833d53ac-9d67-4cb3-a8d8-e8e402d54dba}-DialogFileInfo.xml</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWideHD\DialogFileInfo.xml</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+    </Items>
   </Groups>
   <Sections>
     <Items>
@@ -109,8 +157,8 @@ Click Next to continue or Cancel to exit Setup.</Value>
         </Actions>
         <IncludedGroups>
           <string>Skin Files</string>
-          <string>Default Skin Files</string>
-          <string>DefaultWide Skin files</string>
+          <string>Titan Skin Files</string>
+          <string>DefaultWideHD Skin Files</string>
         </IncludedGroups>
         <PanelName>Tree View Selector</PanelName>
         <WizardButtonsEnum>BackNextCancel</WizardButtonsEnum>
@@ -216,8 +264,8 @@ Click Next to continue or Cancel to exit Setup.</Value>
     <Version>
       <Major>1</Major>
       <Minor>0</Minor>
-      <Build>1</Build>
-      <Revision>999</Revision>
+      <Build>2</Build>
+      <Revision>0</Revision>
     </Version>
     <ExtensionDescription>MyPrograms gives you further control over your HTPC by allowing you to load any windows program while keeping MediaPortal active.</ExtensionDescription>
     <VersionDescription>- Compatibility with MP 1.2.
@@ -260,7 +308,7 @@ Click Next to continue or Cancel to exit Setup.</Value>
           <Description>Online stored screenshot urls separated by ; </Description>
         </SectionParam>
         <SectionParam Name="Force to uninstall on update">
-          <Value>YES</Value>
+          <Value>no</Value>
           <ValueType>Bool</ValueType>
           <Description>Show dialog and force to uninstall previous version when updating an extension. Should only be disabled if you are using an NSIS/MSI installer.</Description>
         </SectionParam>

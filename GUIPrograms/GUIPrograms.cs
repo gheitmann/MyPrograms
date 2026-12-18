@@ -471,6 +471,10 @@ namespace MediaPortal.GUI.GUIPrograms
 
     protected override void OnPageLoad()
     {
+      if (handler == null)
+      {
+        handler = ViewHandler;
+      }
       base.OnPageLoad();
       destroying = false;
 
@@ -605,10 +609,20 @@ namespace MediaPortal.GUI.GUIPrograms
       }
       dlg.DoModal(GetID);
 
-      if (dlg.SelectedLabel == -1)
+      ApplyView(dlg.SelectedLabel);
+    }
+
+    protected override void SetView(int selectedViewId)
+    {
+      ApplyView(selectedViewId);
+    }
+
+    void ApplyView(int selectedLabel)
+    {
+      if (selectedLabel == -1)
         return;
 
-      if (dlg.SelectedLabel == 0)
+      if (selectedLabel == 0)
       {
         int nNewWindow = (int) Window.WINDOW_FILES;
         ProgramState.StartWindow = nNewWindow;
@@ -621,7 +635,9 @@ namespace MediaPortal.GUI.GUIPrograms
       }
       else
       {
-        ViewDefinition selectedView = ViewHandler.Views[dlg.SelectedLabel - 1];
+        if (selectedLabel - 1 >= ViewHandler.Views.Count)
+          return;
+        ViewDefinition selectedView = ViewHandler.Views[selectedLabel - 1];
         ProgramState.View = selectedView.Name;
         ViewHandler.CurrentView = selectedView.Name;
         int nNewWindow = (int)GUIWindow.Window.WINDOW_FILES;

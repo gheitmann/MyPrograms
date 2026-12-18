@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="utf-8"?>
-<PackageClass xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<?xml version='1.0' encoding='utf-8'?>
+<PackageClass>
   <Version>2.0</Version>
   <Groups>
     <Items>
@@ -50,64 +50,50 @@
           <Items />
         </Files>
       </GroupItem>
-      <GroupItem Name="Default Skin Files">
+      <GroupItem Name="Titan Skin Files">
         <ParentGroup>Skin Files</ParentGroup>
-        <DisplayName>Default</DisplayName>
+        <DisplayName>Titan</DisplayName>
         <DefaulChecked>true</DefaulChecked>
-        <Description>Default Skin Files</Description>
+        <Description>Titan Skin Files</Description>
         <Files>
           <Items>
             <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
               <Param1 />
               <UpdateOption>OverwriteIfOlder</UpdateOption>
-              <LocalFileName>..\GUIPrograms.Base\skin\default\DialogFileInfo.xml</LocalFileName>
-              <ZipFileName>Installer{CopyFile}\{86b81c9b-2381-4722-b407-d22b16a7cb39}-DialogFileInfo.xml</ZipFileName>
-              <DestinationFilename>%Skin%\default\DialogFileInfo.xml</DestinationFilename>
+              <LocalFileName>..\GUIPrograms.Base\skin\Titan\myprograms.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{8fed0200-f1d3-46da-be0f-c03564f8febd}-myprograms.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\myprograms.xml</DestinationFilename>
             </FileItem>
             <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
               <Param1 />
               <UpdateOption>OverwriteIfOlder</UpdateOption>
-              <LocalFileName>..\GUIPrograms.Base\skin\default\myprograms.xml</LocalFileName>
-              <ZipFileName>Installer{CopyFile}\{54832e9f-1c2e-4316-b91e-22e0a7969267}-myprograms.xml</ZipFileName>
-              <DestinationFilename>%Skin%\default\myprograms.xml</DestinationFilename>
-            </FileItem>
-            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
-              <Param1 />
-              <UpdateOption>OverwriteIfOlder</UpdateOption>
-              <LocalFileName>..\GUIPrograms.Base\skin\default\Media\hover_my programs.png</LocalFileName>
-              <ZipFileName>Installer{CopyFile}\{9ddca9cd-cf6f-44a4-9d05-918e09b20798}-hover_my programs.png</ZipFileName>
-              <DestinationFilename>%Skin%\default\Media\hover_my programs.png</DestinationFilename>
+              <LocalFileName>..\GUIPrograms.Base\skin\Titan\DialogFileInfo.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4bc7a234-d769-4dfb-97a3-d00f39d0235e}-DialogFileInfo.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\DialogFileInfo.xml</DestinationFilename>
             </FileItem>
           </Items>
         </Files>
       </GroupItem>
-      <GroupItem Name="DefaultWide Skin files">
+      <GroupItem Name="DefaultWideHD Skin Files">
         <ParentGroup>Skin Files</ParentGroup>
-        <DisplayName>DefaultWide</DisplayName>
+        <DisplayName>DefaultWideHD</DisplayName>
         <DefaulChecked>true</DefaulChecked>
-        <Description>DefaultWide Skin files</Description>
+        <Description>DefaultWideHD Skin Files</Description>
         <Files>
           <Items>
             <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
               <Param1 />
               <UpdateOption>OverwriteIfOlder</UpdateOption>
-              <LocalFileName>..\GUIPrograms.Base\skin\defaultWide\DialogFileInfo.xml</LocalFileName>
-              <ZipFileName>Installer{CopyFile}\{b9412b27-f0e6-41a2-9107-07c5bc9b06e8}-DialogFileInfo.xml</ZipFileName>
-              <DestinationFilename>%Skin%\defaultWide\DialogFileInfo.xml</DestinationFilename>
+              <LocalFileName>..\GUIPrograms.Base\skin\DefaultWideHD\myprograms.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{86c821fd-d359-4d56-8767-3ba3f1ac8df1}-myprograms.xml</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWideHD\myprograms.xml</DestinationFilename>
             </FileItem>
             <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
               <Param1 />
               <UpdateOption>OverwriteIfOlder</UpdateOption>
-              <LocalFileName>..\GUIPrograms.Base\skin\defaultWide\myprograms.xml</LocalFileName>
-              <ZipFileName>Installer{CopyFile}\{8a4cb1f2-9158-42a3-9150-1262f41f1737}-myprograms.xml</ZipFileName>
-              <DestinationFilename>%Skin%\defaultWide\myprograms.xml</DestinationFilename>
-            </FileItem>
-            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
-              <Param1 />
-              <UpdateOption>OverwriteIfOlder</UpdateOption>
-              <LocalFileName>..\GUIPrograms.Base\skin\defaultWide\Media\hover_my programs.png</LocalFileName>
-              <ZipFileName>Installer{CopyFile}\{6eafac0d-5f4c-4f7d-bfd3-560b68f01191}-hover_my programs.png</ZipFileName>
-              <DestinationFilename>%Skin%\defaultWide\Media\hover_my programs.png</DestinationFilename>
+              <LocalFileName>..\GUIPrograms.Base\skin\DefaultWideHD\DialogFileInfo.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{833d53ac-9d67-4cb3-a8d8-e8e402d54dba}-DialogFileInfo.xml</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWideHD\DialogFileInfo.xml</DestinationFilename>
             </FileItem>
           </Items>
         </Files>
@@ -164,7 +150,7 @@ Click Next to continue or Cancel to exit Setup.</Value>
               <Description>Description of section, shown in under section title</Description>
             </SectionParam>
             <SectionParam Name="Header image">
-              <Value>..\GUIPrograms.Base\skin\default\Media\hover_my programs.png</Value>
+              <Value />
               <ValueType>File</ValueType>
               <Description>Image in upper right part</Description>
             </SectionParam>
@@ -180,8 +166,8 @@ Click Next to continue or Cancel to exit Setup.</Value>
         </Actions>
         <IncludedGroups>
           <string>Skin Files</string>
-          <string>Default Skin Files</string>
-          <string>DefaultWide Skin files</string>
+          <string>Titan Skin Files</string>
+          <string>DefaultWideHD Skin Files</string>
         </IncludedGroups>
         <PanelName>Tree View Selector</PanelName>
         <WizardButtonsEnum>BackNextCancel</WizardButtonsEnum>
@@ -200,7 +186,7 @@ Click Next to continue or Cancel to exit Setup.</Value>
               <Description>Description of section, shown in under section title</Description>
             </SectionParam>
             <SectionParam Name="Header image">
-              <Value>..\GUIPrograms.Base\skin\default\Media\hover_my programs.png</Value>
+              <Value />
               <ValueType>File</ValueType>
               <Description>Image in upper right part</Description>
             </SectionParam>
@@ -307,13 +293,19 @@ Click Next to continue or Cancel to exit Setup.</Value>
     <Version>
       <Major>1</Major>
       <Minor>0</Minor>
-      <Build>1</Build>
+      <Build>2</Build>
       <Revision>0</Revision>
     </Version>
     <ExtensionDescription>MyPrograms gives you further control over your HTPC by allowing you to load any windows program while keeping MediaPortal active.</ExtensionDescription>
-    <VersionDescription>- Compatibility with MP 1.2.
-- Changed the way 'wait for exit' works to behave how multishorcut plugin does.
-- Minor layout fixes.
+    <VersionDescription>- Compatibility with MP 1.2.
+
+
+- Changed the way 'wait for exit' works to behave how multishorcut plugin does.
+
+
+- Minor layout fixes.
+
+
 - Removed access to non working features (allgame scraper).</VersionDescription>
     <DevelopmentStatus>Beta</DevelopmentStatus>
     <OnlineLocation>http://www.team-mediaportal.com/index.php?option=com_mtree&amp;task=att_download&amp;link_id=152&amp;cf_id=24</OnlineLocation>
@@ -323,7 +315,7 @@ Click Next to continue or Cancel to exit Setup.</Value>
     <Params>
       <Items>
         <SectionParam Name="Icon">
-          <Value>..\GUIPrograms.Base\skin\default\Media\hover_my programs.png</Value>
+          <Value />
           <ValueType>File</ValueType>
           <Description>The icon file of the package (jpg,png,bmp)</Description>
         </SectionParam>
@@ -345,7 +337,7 @@ Click Next to continue or Cancel to exit Setup.</Value>
           <Description>Online stored screenshot urls separated by ; </Description>
         </SectionParam>
         <SectionParam Name="Force to uninstall on update">
-          <Value>YES</Value>
+          <Value>no</Value>
           <ValueType>Bool</ValueType>
           <Description>Show dialog and force to uninstall previous version when updating an extension. Should only be disabled if you are using an NSIS/MSI installer.</Description>
         </SectionParam>

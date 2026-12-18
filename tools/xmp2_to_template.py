@@ -17,7 +17,7 @@ for tag in ("ProjectSettings", "PluginDependencies", "IsSkin", "UniqueFileList")
         root.remove(el)
 
 ver = root.find("GeneralInfo/Version")
-for k, v in zip(("Major", "Minor", "Build", "Revision"), (1, 0, 1, 999)):
+for k, v in zip(("Major", "Minor", "Build", "Revision"), (1, 0, 2, 0)):
     e = ver.find(k)
     if e is None:
         e = ET.SubElement(ver, k)
@@ -46,7 +46,9 @@ for parent in root.iter("Items"):
     for fi in list(parent):
         if fi.tag == "FileItem":
             dest = (fi.findtext("DestinationFilename") or "").lower()
-            if "%skin%" in dest or dest.endswith("\\default") or dest.endswith("\\defaultwide"):
+            if dest.endswith("\\default\\myprograms.xml") or dest.endswith("\\default\\dialogfileinfo.xml") \
+                    or dest.endswith("\\defaultwide\\myprograms.xml") or dest.endswith("\\defaultwide\\dialogfileinfo.xml") \
+                    or "\\default\\media\\" in dest or "\\defaultwide\\media\\" in dest:
                 print("entfernt (Skin):", fi.findtext("DestinationFilename"))
                 parent.remove(fi)
                 dropped += 1

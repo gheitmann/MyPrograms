@@ -38,5 +38,5 @@ using MediaPortal.Common.Utils;
 [assembly: UsesSubsystem("MP.SkinEngine.Dialogs", false)]
 [assembly: UsesSubsystem("MP.DB")]
 
-[assembly: AssemblyVersion("1.0.1.0")]
-[assembly: AssemblyFileVersion("1.0.1.0")]
+[assembly: AssemblyVersion("1.0.2.0")]
+[assembly: AssemblyFileVersion("1.0.2.0")]

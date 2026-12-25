@@ -12,11 +12,21 @@ This repository is an **unofficial MediaPortal 1.39 port** of MyPrograms 1.0.1.0
 
 | Item | Value |
 |---|---|
-| Version | **1.0.2.0** (upstream assembly 1.0.1.0) |
-| Package | `dist/MyPrograms-1.0.2.0-MP139.mpe1` - 8 payload files, 112.3 KB |
+| Version | **1.0.4.0** (upstream assembly 1.0.1.0) |
+| Package | `dist/MyPrograms-1.0.4.0-MP139.mpe1` - 4 payload files, 105.1 KB |
 | Plugin | `%Plugins%\Windows\GUIPrograms.dll` - AnyCPU, 351.232 B, .NET Framework 4.7.2 |
 | Config | `%Config%\FileDetailContents.xml`, `%Config%\ProgramSettingProfiles.xml`, `%Base%\defaults\ProgramViews.xml` |
-| Skins | `%Skin%\Titan\{myprograms.xml,DialogFileInfo.xml}`, `%Skin%\DefaultWideHD\{myprograms.xml,DialogFileInfo.xml}` (1920x1080) |
+| Skins | none - the maintained MediaPortal 1.39 skins own the MyPrograms layouts; the package installs only the plugin, config and defaults |
+
+## Skin ownership
+
+Since 1.0.4.0 the package ships no `%Skin%` files. The maintained MediaPortal 1.39
+skins own the MyPrograms layouts (`myprograms.xml`, `DialogFileInfo.xml`); the
+layouts follow the 1.39 base class contract (`Common.GUIPlugins.WindowPluginBase`:
+facade control 50, layout menubutton 2, sortbutton 3, views menubutton 5; the
+plugin binds refresh button 4 and the screenshot image 6). 1.0.3.0 still bundled
+generated per-skin copies of the aMPed layout under `Skins/`; they were removed
+together with the `%Skin%` manifest entries.
 
 ## Port changes
 

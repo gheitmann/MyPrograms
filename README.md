@@ -66,3 +66,15 @@ Notes:
   installed the plugin loads cleanly.
 
 Origin and licence: see `NOTICE.md`.
+
+<!-- final-verification-screenshots -->
+## Screenshots
+
+Curated screenshots from the MediaPortal 1.39 end-to-end verification (MyPrograms, x64, seeded test data):
+
+| Skin | View | Screenshot |
+| --- | --- | --- |
+| Apollo | Main window | ![MyPrograms – Apollo – Main window](docs/screenshots/x64-Apollo-main-01.png) |
+| Apollo | Interaction state | ![MyPrograms – Apollo – Interaction state](docs/screenshots/x64-Apollo-interact-02.png) |
+| Ares | Main window | ![MyPrograms – Ares – Main window](docs/screenshots/x64-Ares-main-01.png) |
+| Ares | Interaction state | ![MyPrograms – Ares – Interaction state](docs/screenshots/x64-Ares-interact-02.png) |

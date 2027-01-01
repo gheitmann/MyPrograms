@@ -1,5 +1,13 @@
 # MyPrograms for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyPrograms/
+- Original author(s): weaberd
+- Licence: No licence file was found in the original repository; all rights remain with the author.
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 MyPrograms (assembly `GUIPrograms.dll`) is a MediaPortal window plugin that
 launches applications, emulators and games from inside MediaPortal. It keeps an
 application database (`ProgramDatabaseV4.db3`), supports views, favourites,
